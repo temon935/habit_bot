@@ -1,0 +1,30 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# База данных
+*.db
+*.sqlite
+*.sqlite3
+
+# Секреты
+.env
+config_local.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Логи
+*.log
+bot.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

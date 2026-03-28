@@ -1,0 +1,13 @@
+from enum import Enum, auto
+
+class States:
+    """Состояния для ConversationHandler"""
+    WAITING_FOR_FIRST_HABIT = 1
+    WAITING_FOR_HABIT_NAME = 2
+    WAITING_FOR_HABIT_TARGET = 3
+    SELECTING_HABIT_TO_EDIT = 4
+    WAITING_FOR_EDIT_HABIT_NAME = 5
+    WAITING_FOR_EDIT_TARGET = 6
+    SELECTING_HABIT_TO_DELETE = 7
+    CONFIRM_DELETE = 8
+    SELECTING_HABIT_TO_CHECK = 9
